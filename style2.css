@@ -1,0 +1,44 @@
+/*selector{
+    property:value;
+    property:value;
+    }*/
+
+.c1{
+    text-decoration: wavy;
+    font-size: 30px;
+    font-family: sans-serif;
+    font-style: oblique;
+    font-weight: 700;
+    font-variant: small-caps;
+    color: blue;
+}
+
+#skills{
+    color: green  ;
+}
+body{
+    background-image: url();
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.div{
+    background: red;
+    width: 20%;
+}
+h1{
+    font-size: 200%;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-variant: small-caps;
+    border: solid 14px brown;
+    border-top: dashed blue 12px;
+    border-right: ;
+    border-left: ;
+    border-bottom: ;
+    padding: 60px;
+    padding: 40px 12px 12px 10px;
+
+}
